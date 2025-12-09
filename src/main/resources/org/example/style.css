@@ -1,0 +1,104 @@
+/* ===== Root window background ===== */
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #6a11cb, #2575fc);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ===== Title text ===== */
+.title-text {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 6, 0.5, 2, 2);
+    -fx-padding: 20 0 40 0;
+}
+
+/* ===== Buttons ===== */
+.button {
+    -fx-background-color: #ffffffaa;
+    -fx-text-fill: #333;
+    -fx-font-size: 16px;
+    -fx-padding: 12 25 12 25;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+    -fx-border-width: 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 2, 2);
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+.button:hover {
+    -fx-background-color: #ffffff;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 6, 0, 3, 3);
+}
+
+/* ===== TextField and ComboBox ===== */
+.text-field, .combo-box {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 14px;
+    -fx-background-color: #ffffffcc;
+    -fx-border-color: transparent;
+}
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+}
+
+/* ===== Card style for tariffs ===== */
+.tarif-card {
+    -fx-background-color: #ffffffee;
+    -fx-background-radius: 20;
+    -fx-padding: 15;
+    -fx-spacing: 5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);
+}
+
+/* === Черный шрифт ДЛЯ карточек тарифов === */
+.tarif-card .label {
+    -fx-text-fill: #222;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.tarif-card:hover {
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 8, 0, 3, 3);
+}
+
+/* ===== Second window (Add/Edit Tarif) background ===== */
+.add-tarif-root {
+    -fx-background-color: linear-gradient(to bottom right, #FF5F6D, #FFC371);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 20;
+    /* ===== Special action buttons (Load / Save) ===== */
+    .action-button {
+        -fx-background-color: #ffffff55;
+        -fx-text-fill: black;
+        -fx-font-size: 17px;
+        -fx-padding: 12 28;
+        -fx-background-radius: 22;
+        -fx-font-weight: bold;
+        -fx-border-color: rgba(255,255,255,0.55);
+        -fx-border-width: 1.3px;
+        -fx-cursor: hand;
+
+        -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0.3, 1, 2);
+
+        -fx-transition: all 0.25s ease-in-out;
+    }
+
+    .action-button:hover {
+        -fx-background-color: #ffffffbb;
+        -fx-text-fill: #222;
+        -fx-scale-x: 1.06;
+        -fx-scale-y: 1.06;
+
+        -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.45), 9, 0.5, 2, 3);
+    }
+
+}
